@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "01KYZJK8PQ2MH3JFDKRZV6YTPN",
+    "outboundTraceId": "01KYZJK8PQ2MH3JFDKRZV6YTPN"
+  },
+  "controlNumber": "82461583",
+  "reassociationKey": "82461583",
+  "tradingPartnerServiceId": "STEDI",
+  "provider": {
+    "providerName": "Clearance Demo Practice",
+    "entityIdentifier": "Provider",
+    "entityType": "Non-Person Entity",
+    "npi": "1999999984"
+  },
+  "subscriber": {
+    "memberId": "23051322",
+    "firstName": "Bernie",
+    "lastName": "Prohas",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "aaaErrors": [
+      {
+        "field": "AAA",
+        "code": "73",
+        "description": "Invalid/Missing Subscriber/Insured Name",
+        "followupAction": "Please Correct and Resubmit",
+        "location": "Loop 2100C",
+        "possibleResolutions": "The payer doesn't recognize the subscriber's name.\n• Ensure that the `subscriber.firstName` and `subscriber.lastName` are valid and spelled correctly.\n• Enter the patient's name exactly as it appears on their insurance card, if available, including any special or punctuation characters such as apostrophes, hyphens (dashes), or spaces. Review our other best practices for [entering patient names](https://www.stedi.com/docs/healthcare/send-eligibility-checks#patient-names)."
+      }
+    ]
+  },
+  "subscriberTraceNumbers": [
+    {
+      "traceTypeCode": "1",
+      "traceType": "Current Transaction Trace Numbers",
+      "referenceIdentification": "01KYZJK8PQ2MH3JFDKRZV6YTPN",
+      "originatingCompanyIdentifier": "3117151744"
+    }
+  ],
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "Stedi Test",
+    "payorIdentification": "STEDITEST"
+  },
+  "errors": [
+    {
+      "field": "AAA",
+      "code": "73",
+      "description": "Invalid/Missing Subscriber/Insured Name",
+      "followupAction": "Please Correct and Resubmit",
+      "location": "Loop 2100C",
+      "possibleResolutions": "The payer doesn't recognize the subscriber's name.\n• Ensure that the `subscriber.firstName` and `subscriber.lastName` are valid and spelled correctly.\n• Enter the patient's name exactly as it appears on their insurance card, if available, including any special or punctuation characters such as apostrophes, hyphens (dashes), or spaces. Review our other best practices for [entering patient names](https://www.stedi.com/docs/healthcare/send-eligibility-checks#patient-names)."
+    }
+  ],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260801*2110*^*00501*082461583*0*T*`~GS*HB*STEDI*117151744*20260801*211004*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*01KYZJK8PQ2MH3JFDKRZV6YTPN*20260801*211004~HL*1**20*1~NM1*PR*2*Stedi Test*****PI*STEDITEST~HL*2*1*21*1~NM1*1P*2*Clearance Demo Practice*****XX*1999999984~HL*3*2*22*0~TRN*1*01KYZJK8PQ2MH3JFDKRZV6YTPN*3117151744~NM1*IL*1*Prohas*Bernie****MI*23051322~AAA*N**73*C~SE*11*0001~GE*1*1~IEA*1*082461583~",
+  "eligibilitySearchId": "019fbf29-a2d6-73f0-bc3b-3351cfc6718c",
+  "id": "ec_019fbf29-a2ca-7572-84ed-927916881f2b"
+}

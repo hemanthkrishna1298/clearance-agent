@@ -1,0 +1,3233 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "01KYZTYEEHFSYRKQ8WRNE61E5W",
+    "outboundTraceId": "01KYZTYEEHFSYRKQ8WRNE61E5W"
+  },
+  "controlNumber": "967514133",
+  "reassociationKey": "967514133",
+  "tradingPartnerServiceId": "62308",
+  "provider": {
+    "providerName": "Provider Name",
+    "entityIdentifier": "Provider",
+    "entityType": "Non-Person Entity",
+    "npi": "1999999984"
+  },
+  "subscriber": {
+    "memberId": "5643296",
+    "firstName": "Rolando",
+    "lastName": "Arrojo",
+    "middleName": "A",
+    "gender": "M",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "dateOfBirth": "19710102",
+    "groupNumber": "00123874",
+    "address": {
+      "address1": "1 Main St Suite 1",
+      "city": "Nashville",
+      "state": "TN",
+      "postalCode": "37207"
+    }
+  },
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "CHLIC",
+    "federalTaxpayersIdNumber": "591056496",
+    "contactInformation": {
+      "contacts": [
+        {
+          "communicationMode": "Telephone",
+          "communicationNumber": "8664942111"
+        },
+        {
+          "communicationMode": "Uniform Resource Locator (URL)",
+          "communicationNumber": "cignaforhcp.cigna.com"
+        }
+      ]
+    }
+  },
+  "planInformation": {
+    "groupNumber": "00123874",
+    "groupDescription": "ACME, Inc."
+  },
+  "planDateInformation": {
+    "planBegin": "20240101",
+    "planEnd": "20241231",
+    "eligibilityBegin": "20230101"
+  },
+  "planStatus": [
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "Humana Gold Plan",
+      "serviceTypeCodes": [
+        "30"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "1",
+        "54",
+        "33",
+        "98",
+        "88",
+        "UC",
+        "47",
+        "50",
+        "AL",
+        "MH",
+        "35",
+        "86",
+        "48"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "1"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "MH"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "47"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "Open Access Plus",
+      "serviceTypeCodes": [
+        "30"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "89",
+        "92",
+        "91",
+        "90",
+        "9",
+        "70"
+      ]
+    }
+  ],
+  "benefitsInformation": [
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "Humana Gold Plan"
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "1",
+        "54",
+        "33",
+        "98",
+        "88",
+        "UC",
+        "47",
+        "50",
+        "AL",
+        "MH",
+        "35",
+        "86",
+        "48"
+      ],
+      "serviceTypes": [
+        "Medical Care",
+        "Long Term Care",
+        "Chiropractic",
+        "Professional (Physician) Visit - Office",
+        "Pharmacy",
+        "Urgent Care",
+        "Hospital",
+        "Hospital - Outpatient",
+        "Vision (Optometry)",
+        "Mental Health",
+        "Dental Care",
+        "Emergency Services",
+        "Hospital - Inpatient"
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "1"
+      ],
+      "serviceTypes": [
+        "Medical Care"
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "MH"
+      ],
+      "serviceTypes": [
+        "Mental Health"
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "47"
+      ],
+      "serviceTypes": [
+        "Hospital"
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "Open Access Plus"
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "89",
+        "92",
+        "91",
+        "90",
+        "9",
+        "70"
+      ],
+      "serviceTypes": [
+        "Free Standing Prescription Drug",
+        "Generic Prescription Drug",
+        "Brand Name Prescription Drug",
+        "Mail Order Prescription Drug",
+        "Other Medical",
+        "Transplants"
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "2"
+      ],
+      "serviceTypes": [
+        "Surgical"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Preventive Colonoscopy"
+        },
+        {
+          "description": "Cardiac"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "2",
+        "7"
+      ],
+      "serviceTypes": [
+        "Surgical",
+        "Anesthesia"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Preventive Colonoscopy"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "2"
+      ],
+      "serviceTypes": [
+        "Surgical"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Cardiac"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitAmount": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitAmount": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitAmount": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "21",
+        "industry": "Inpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "21",
+          "industry": "Inpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "21",
+        "industry": "Inpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "21",
+          "industry": "Inpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82",
+        "81"
+      ],
+      "serviceTypes": [
+        "Family Planning",
+        "Routine Physical"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82",
+        "81"
+      ],
+      "serviceTypes": [
+        "Family Planning",
+        "Routine Physical"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82",
+        "81"
+      ],
+      "serviceTypes": [
+        "Family Planning",
+        "Routine Physical"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82",
+        "81"
+      ],
+      "serviceTypes": [
+        "Family Planning",
+        "Routine Physical"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "49",
+        "industry": "Independent Clinic"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "49",
+          "industry": "Independent Clinic"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82",
+        "81"
+      ],
+      "serviceTypes": [
+        "Family Planning",
+        "Routine Physical"
+      ],
+      "benefitAmount": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82",
+        "81"
+      ],
+      "serviceTypes": [
+        "Family Planning",
+        "Routine Physical"
+      ],
+      "benefitAmount": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82",
+        "81"
+      ],
+      "serviceTypes": [
+        "Family Planning",
+        "Routine Physical"
+      ],
+      "benefitAmount": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82",
+        "81"
+      ],
+      "serviceTypes": [
+        "Family Planning",
+        "Routine Physical"
+      ],
+      "benefitAmount": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "49",
+        "industry": "Independent Clinic"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "49",
+          "industry": "Independent Clinic"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Including Women's Contraceptive Surgery"
+        },
+        {
+          "description": "Contraceptive Management PCP"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Including Women's Contraceptive Surgery"
+        },
+        {
+          "description": "Contraceptive Management PCP"
+        },
+        {
+          "description": "Contraceptive Management Specialist"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "10",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Contraceptive Management PCP"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "10",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Contraceptive Management PCP"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "10",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Contraceptive Management PCP"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Contraceptive Management PCP"
+        },
+        {
+          "description": "Contraceptive Management Specialist"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "10",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Contraceptive Management"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "49",
+        "industry": "Independent Clinic"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "49",
+          "industry": "Independent Clinic"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Contraceptive Management"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "49",
+        "industry": "Independent Clinic"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "49",
+          "industry": "Independent Clinic"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Tubal Ligation"
+        },
+        {
+          "description": "General"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Tubal Ligation"
+        },
+        {
+          "description": "Including Women's Contraceptive Surgery"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "21",
+        "industry": "Inpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "21",
+          "industry": "Inpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "10",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "General"
+        },
+        {
+          "description": "Benefit also applies to convenience care"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Contraceptive Management Specialist"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "82"
+      ],
+      "serviceTypes": [
+        "Family Planning"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Contraceptive Management Specialist"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Telehealth through contracted vendor"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "10",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Telehealth through contracted vendor"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitAmount": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "10",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Other Services Specialist"
+        },
+        {
+          "description": "Routine"
+        },
+        {
+          "description": "Specialist"
+        },
+        {
+          "description": "PCP"
+        },
+        {
+          "description": "Other Services PCP - Virtual Care Included For Specific Services"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Routine"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "98"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Routine - Included For Specific Services"
+        },
+        {
+          "description": "Specialist"
+        },
+        {
+          "description": "PCP"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitPercent": "0.1",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "X-Ray"
+        },
+        {
+          "description": "General"
+        },
+        {
+          "description": "Professional Services"
+        },
+        {
+          "description": "Lab"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "100",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "100",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "additionalInformation": [
+        {
+          "description": "General"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "23",
+        "industry": "Emergency Room - Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "23",
+          "industry": "Emergency Room - Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "69"
+      ],
+      "serviceTypes": [
+        "Maternity"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Ultrasound"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "69"
+      ],
+      "serviceTypes": [
+        "Maternity"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Ultrasound Specialist"
+        },
+        {
+          "description": "Lab Specialist"
+        },
+        {
+          "description": "Ultrasound PCP"
+        },
+        {
+          "description": "Gestational Diabetes Screening"
+        },
+        {
+          "description": "Lab PCP"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "69"
+      ],
+      "serviceTypes": [
+        "Maternity"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Gestational Diabetes Screening"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "21",
+        "industry": "Inpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "21",
+          "industry": "Inpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "75"
+      ],
+      "serviceTypes": [
+        "Prosthetic Device"
+      ],
+      "benefitPercent": "0.1",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Including Mastectomy Bra"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "75"
+      ],
+      "serviceTypes": [
+        "Prosthetic Device"
+      ],
+      "benefitPercent": "0.5",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Including Mastectomy Bra"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "81",
+        "AD",
+        "AE"
+      ],
+      "serviceTypes": [
+        "Routine Physical",
+        "Occupational Therapy",
+        "Physical Medicine"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "81",
+        "AD",
+        "AE",
+        "64"
+      ],
+      "serviceTypes": [
+        "Routine Physical",
+        "Occupational Therapy",
+        "Physical Medicine",
+        "Acupuncture"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "81",
+        "AD",
+        "AE"
+      ],
+      "serviceTypes": [
+        "Routine Physical",
+        "Occupational Therapy",
+        "Physical Medicine"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Included For Specific Services"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "99",
+        "industry": "Other Place of Service"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "99",
+          "industry": "Other Place of Service"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "81"
+      ],
+      "serviceTypes": [
+        "Routine Physical"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Pap Smear"
+        },
+        {
+          "description": "PSA and Prostate Exam"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "17"
+      ],
+      "serviceTypes": [
+        "Pre-Admission Testing"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Lab PCP"
+        },
+        {
+          "description": "X-Ray PCP"
+        },
+        {
+          "description": "Lab Specialist"
+        },
+        {
+          "description": "X-Ray Specialist"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "80"
+      ],
+      "serviceTypes": [
+        "Immunizations"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "HPV"
+        },
+        {
+          "description": "General"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "80",
+        "76",
+        "19",
+        "BH",
+        "UC"
+      ],
+      "serviceTypes": [
+        "Immunizations",
+        "Dialysis",
+        "Pneumonia Vaccine",
+        "Pediatric",
+        "Urgent Care"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "80",
+        "76",
+        "19",
+        "BH",
+        "UC"
+      ],
+      "serviceTypes": [
+        "Immunizations",
+        "Dialysis",
+        "Pneumonia Vaccine",
+        "Pediatric",
+        "Urgent Care"
+      ],
+      "benefitAmount": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "76"
+      ],
+      "serviceTypes": [
+        "Dialysis"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "PCP - Included For Specific Services"
+        },
+        {
+          "description": "PCP"
+        },
+        {
+          "description": "Specialist - Included For Specific Services"
+        },
+        {
+          "description": "Specialist"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "BG"
+      ],
+      "serviceTypes": [
+        "Cardiac Rehabilitation"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Specialist"
+        },
+        {
+          "description": "Requires prior authorization after 36 visit(s)"
+        },
+        {
+          "description": "PCP"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "A1"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Nursing Home"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "quantityQualifierCode": "VS",
+      "quantityQualifier": "Visits",
+      "benefitQuantity": "100",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Combined Home Health Care and Professional (Physician) Visit (Nursing Home)"
+        },
+        {
+          "description": "Amounts apply to both in-network and out-of-network"
+        }
+      ]
+    },
+    {
+      "code": "CB",
+      "name": "Coverage Basis",
+      "serviceTypeCodes": [
+        "A1",
+        "AG"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Nursing Home",
+        "Skilled Nursing Care"
+      ],
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "A1"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Nursing Home"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "quantityQualifierCode": "VS",
+      "quantityQualifier": "Visits",
+      "benefitQuantity": "100",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Amounts apply to both in-network and out-of-network"
+        },
+        {
+          "description": "Combined Home Health Care and Professional (Physician) Visit (Nursing Home)"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "BR"
+      ],
+      "serviceTypes": [
+        "Eye"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Cataract Surgery"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "BR"
+      ],
+      "serviceTypes": [
+        "Eye"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Cataract Surgery"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "BR"
+      ],
+      "serviceTypes": [
+        "Eye"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Glaucoma Screening Specialist"
+        },
+        {
+          "description": "Specialist"
+        },
+        {
+          "description": "PCP"
+        },
+        {
+          "description": "Glaucoma Screening PCP"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "73"
+      ],
+      "serviceTypes": [
+        "Diagnostic Medical"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "PCP"
+        },
+        {
+          "description": "Pulmonary PCP"
+        },
+        {
+          "description": "Specialist"
+        },
+        {
+          "description": "Pulmonary Specialist"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "8",
+        "7"
+      ],
+      "serviceTypes": [
+        "Surgical Assistance",
+        "Anesthesia"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "General"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "7"
+      ],
+      "serviceTypes": [
+        "Anesthesia"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Preventive Colonoscopy"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "70",
+        "AF"
+      ],
+      "serviceTypes": [
+        "Transplants",
+        "Speech Therapy"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "70",
+        "97",
+        "AF"
+      ],
+      "serviceTypes": [
+        "Transplants",
+        "Anesthesiologist",
+        "Speech Therapy"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "19",
+        "UC"
+      ],
+      "serviceTypes": [
+        "Pneumonia Vaccine",
+        "Urgent Care"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AD",
+        "AE"
+      ],
+      "serviceTypes": [
+        "Occupational Therapy",
+        "Physical Medicine"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AD",
+        "AE"
+      ],
+      "serviceTypes": [
+        "Occupational Therapy",
+        "Physical Medicine"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "22",
+        "industry": "On Campus-Outpatient Hospital"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "22",
+          "industry": "On Campus-Outpatient Hospital"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AD",
+        "AE",
+        "64"
+      ],
+      "serviceTypes": [
+        "Occupational Therapy",
+        "Physical Medicine",
+        "Acupuncture"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "UC"
+      ],
+      "serviceTypes": [
+        "Urgent Care"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "50",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Services rendered thru Client Specific Network"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AG"
+      ],
+      "serviceTypes": [
+        "Skilled Nursing Care"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "quantityQualifierCode": "DY",
+      "quantityQualifier": "Days",
+      "benefitQuantity": "100",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Amounts apply to both in-network and out-of-network"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "AG"
+      ],
+      "serviceTypes": [
+        "Skilled Nursing Care"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "quantityQualifierCode": "DY",
+      "quantityQualifier": "Days",
+      "benefitQuantity": "100",
+      "authOrCertIndicator": "Y",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Amounts apply to both in-network and out-of-network"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "benefitPercent": "0",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Virtual Care Included For Specific Services"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitAmount": "20",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Virtual Care Included For Specific Services"
+        }
+      ],
+      "eligibilityAdditionalInformation": {
+        "codeListQualifierCode": "ZZ",
+        "codeListQualifier": "Mutually Defined",
+        "industryCode": "11",
+        "industry": "Office"
+      },
+      "eligibilityAdditionalInformationList": [
+        {
+          "codeListQualifierCode": "ZZ",
+          "codeListQualifier": "Mutually Defined",
+          "industryCode": "11",
+          "industry": "Office"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "quantityQualifierCode": "VS",
+      "quantityQualifier": "Visits",
+      "benefitQuantity": "25",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Amounts apply to both in-network and out-of-network"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "quantityQualifierCode": "VS",
+      "quantityQualifier": "Visits",
+      "benefitQuantity": "25",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Virtual Care Included For Specific Services"
+        },
+        {
+          "description": "Amounts apply to both in-network and out-of-network"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "64"
+      ],
+      "serviceTypes": [
+        "Acupuncture"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "quantityQualifierCode": "VS",
+      "quantityQualifier": "Visits",
+      "benefitQuantity": "20",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Amounts apply to both in-network and out-of-network"
+        }
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Limitations",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "64"
+      ],
+      "serviceTypes": [
+        "Acupuncture"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "quantityQualifierCode": "VS",
+      "quantityQualifier": "Visits",
+      "benefitQuantity": "20",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Amounts apply to both in-network and out-of-network"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260801*2335*^*00501*967514133*0*T*`~GS*HB*STEDI*117151744*20260801*233559*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*01KYZTYEEHFSYRKQ8WRNE61E5W*20260325*0901~HL*1**20*1~NM1*PR*2*CHLIC*****FI*591056496~PER*IC**TE*8664942111*UR*cignaforhcp.cigna.com~HL*2*1*21*1~NM1*1P*2*Provider Name*****XX*1999999984~HL*3*2*22*0~NM1*IL*1*Arrojo*Rolando*A***MI*5643296~REF*6P*00123874~REF*6P*00123874*ACME, Inc.~N3*1 Main St Suite 1~N4*Nashville*TN*37207~DMG*D8*19710102*M~DTP*346*D8*20240101~DTP*347*D8*20241231~DTP*356*D8*20230101~EB*1**30**Humana Gold Plan~EB*1**1^54^33^98^88^UC^47^50^AL^MH^35^86^48~EB*1**1~EB*1**MH~EB*1**47~EB*1**30**Open Access Plus~EB*1**89^92^91^90^9^70~EB*A*IND*2*****0***N*Y~MSG*Preventive Colonoscopy~MSG*Cardiac~III*ZZ*11~EB*A*IND*2^7*****0***N*Y~MSG*Preventive Colonoscopy~III*ZZ*22~EB*B*IND*2***27*20****N*Y~MSG*Cardiac~III*ZZ*11~EB*C*IND*82****0****Y*Y~MSG*Includes services provided by Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*11~EB*C*IND*82****0****Y*Y~MSG*Includes services provided by Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*22~EB*C*IND*82****0****Y*Y~MSG*Includes services provided by Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*21~EB*B*IND*82***27*20****Y*Y~MSG*Services rendered thru Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*11~EB*A*IND*82*****0***Y*Y~MSG*Services rendered thru Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*11~EB*A*IND*82*****0***Y*Y~MSG*Services rendered thru Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*22~EB*A*IND*82*****0***Y*Y~MSG*Services rendered thru Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*21~EB*A*IND*82^81*****0***N*Y~MSG*Services rendered thru Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*11~EB*A*IND*82^81*****0***N*Y~MSG*Services rendered thru Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*22~EB*A*IND*82^81*****0***N*Y~MSG*Services rendered thru Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*99~EB*A*IND*82^81*****0***N*Y~MSG*Services rendered thru Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*49~EB*C*IND*82^81****0****N*Y~MSG*Includes services provided by Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*11~EB*C*IND*82^81****0****N*Y~MSG*Includes services provided by Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*22~EB*C*IND*82^81****0****N*Y~MSG*Includes services provided by Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*99~EB*C*IND*82^81****0****N*Y~MSG*Includes services provided by Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*49~EB*B*IND*82***27*20****N*Y~MSG*Services rendered thru Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*11~EB*B*IND*82***27*20****N*Y~MSG*Services rendered thru Client Specific Network~MSG*Benefit also applies to convenience care~III*ZZ*99~EB*A*IND*82*****0***N*Y~MSG*Including Women's Contraceptive Surgery~MSG*Contraceptive Management PCP~III*ZZ*22~EB*A*IND*82*****0***N*Y~MSG*Including Women's Contraceptive Surgery~MSG*Contraceptive Management PCP~MSG*Contraceptive Management Specialist~III*ZZ*11~EB*B*IND*82***27*10****N*Y~MSG*Contraceptive Management PCP~III*ZZ*11~EB*B*IND*82***27*10****N*Y~MSG*Contraceptive Management PCP~III*ZZ*99~EB*B*IND*82***27*10****N*Y~MSG*Contraceptive Management PCP~III*ZZ*22~EB*A*IND*82*****0***N*Y~MSG*Contraceptive Management PCP~MSG*Contraceptive Management Specialist~III*ZZ*99~EB*B*IND*82***27*10****N*Y~MSG*Contraceptive Management~III*ZZ*49~EB*A*IND*82*****0***N*Y~MSG*Contraceptive Management~III*ZZ*49~EB*A*IND*82*****0***Y*Y~MSG*Tubal Ligation~MSG*General~III*ZZ*11~EB*A*IND*82*****0***Y*Y~MSG*Tubal Ligation~MSG*Including Women's Contraceptive Surgery~III*ZZ*21~EB*B*IND*82***27*10****N*Y~MSG*Services rendered thru Client Specific Network~III*ZZ*22~EB*B*IND*82***27*20****Y*Y~MSG*General~MSG*Benefit also applies to convenience care~III*ZZ*11~EB*B*IND*82***27*20****N*Y~MSG*Contraceptive Management Specialist~III*ZZ*99~EB*B*IND*82***27*20****N*Y~MSG*Contraceptive Management Specialist~III*ZZ*11~EB*A*IND*98*****0***N*Y~MSG*Telehealth through contracted vendor~III*ZZ*99~EB*B*IND*98***27*10****N*Y~MSG*Telehealth through contracted vendor~III*ZZ*99~EB*C*IND*98****0****N*Y~MSG*Includes services provided by Client Specific Network~III*ZZ*99~EB*A*IND*98*****0***N*Y~MSG*Services rendered thru Client Specific Network~III*ZZ*99~EB*B*IND*98***27*10****N*Y~MSG*Services rendered thru Client Specific Network~III*ZZ*99~EB*A*IND*98*****0***N*Y~MSG*Other Services Specialist~MSG*Routine~MSG*Specialist~MSG*PCP~MSG*Other Services PCP - Virtual Care Included For Specific Services~III*ZZ*11~EB*A*IND*98*****0***N*Y~MSG*Routine~III*ZZ*22~EB*A*IND*98*****0***N*Y~MSG*Routine - Included For Specific Services~MSG*Specialist~MSG*PCP~III*ZZ*99~EB*A*IND*86*****.1***N*N~MSG*X-Ray~MSG*General~MSG*Professional Services~MSG*Lab~III*ZZ*23~EB*B*IND*86***27*100****N*Y~MSG*Services rendered thru Client Specific Network~III*ZZ*23~EB*B*IND*86***27*100****N*W~MSG*General~III*ZZ*23~EB*A*IND*69*****0***N*Y~MSG*Ultrasound~III*ZZ*22~EB*A*IND*69*****0***N*Y~MSG*Ultrasound Specialist~MSG*Lab Specialist~MSG*Ultrasound PCP~MSG*Gestational Diabetes Screening~MSG*Lab PCP~III*ZZ*11~EB*A*IND*69*****0***N*Y~MSG*Gestational Diabetes Screening~III*ZZ*21~EB*A*IND*75*****.1***N*Y~MSG*Including Mastectomy Bra~EB*A*IND*75*****.5***N*N~MSG*Including Mastectomy Bra~EB*A*IND*81^AD^AE*****0***N*Y~III*ZZ*22~EB*A*IND*81^AD^AE^64*****0***N*Y~III*ZZ*11~EB*A*IND*81^AD^AE*****0***N*Y~MSG*Included For Specific Services~III*ZZ*99~EB*A*IND*81*****0***N*Y~MSG*Pap Smear~MSG*PSA and Prostate Exam~EB*A*IND*17*****0***N*Y~MSG*Lab PCP~MSG*X-Ray PCP~MSG*Lab Specialist~MSG*X-Ray Specialist~III*ZZ*11~EB*A*IND*80*****0***N*Y~MSG*HPV~MSG*General~EB*A*IND*80^76^19^BH^UC*****0***N*Y~MSG*Services rendered thru Client Specific Network~EB*C*IND*80^76^19^BH^UC****0****N*Y~MSG*Includes services provided by Client Specific Network~EB*A*IND*76*****0***N*Y~MSG*PCP - Included For Specific Services~MSG*PCP~MSG*Specialist - Included For Specific Services~MSG*Specialist~EB*A*IND*BG*****0***Y*Y~MSG*Specialist~MSG*Requires prior authorization after 36 visit(s)~MSG*PCP~III*ZZ*11~EB*F*IND*A1***23***VS*100*Y*Y~MSG*Includes services provided by Client Specific Network~MSG*Combined Home Health Care and Professional (Physician) Visit (Nursing Home)~MSG*Amounts apply to both in-network and out-of-network~EB*CB**A1^AG********Y*W~EB*F*IND*A1***23***VS*100*Y*N~MSG*Amounts apply to both in-network and out-of-network~MSG*Combined Home Health Care and Professional (Physician) Visit (Nursing Home)~EB*A*IND*BR*****0***Y*Y~MSG*Cataract Surgery~III*ZZ*11~EB*B*IND*BR***27*20****Y*Y~MSG*Cataract Surgery~III*ZZ*11~EB*A*IND*BR*****0***N*Y~MSG*Glaucoma Screening Specialist~MSG*Specialist~MSG*PCP~MSG*Glaucoma Screening PCP~III*ZZ*11~EB*A*IND*73*****0***N*Y~MSG*PCP~MSG*Pulmonary PCP~MSG*Specialist~MSG*Pulmonary Specialist~III*ZZ*11~EB*A*IND*8^7*****0***Y*Y~MSG*General~III*ZZ*11~EB*A*IND*7*****0***N*Y~MSG*Preventive Colonoscopy~III*ZZ*11~EB*B*IND*70^AF***27*20****Y*Y~III*ZZ*11~EB*A*IND*70^97^AF*****0***Y*Y~III*ZZ*11~EB*A*IND*19^UC*****0***N*Y~EB*B*IND*AD^AE***27*20****N*Y~MSG*Services rendered thru Client Specific Network~III*ZZ*22~EB*B*IND*AD^AE***27*20****N*Y~III*ZZ*22~EB*B*IND*AD^AE^64***27*20****N*Y~III*ZZ*11~EB*B*IND*UC***27*50****N*Y~EB*B*IND*UC***27*50****N*Y~MSG*Services rendered thru Client Specific Network~EB*F*IND*AG***23***DY*100*Y*Y~MSG*Includes services provided by Client Specific Network~MSG*Amounts apply to both in-network and out-of-network~EB*F*IND*AG***23***DY*100*Y*N~MSG*Amounts apply to both in-network and out-of-network~EB*A*IND*33*****0***N*Y~MSG*Virtual Care Included For Specific Services~III*ZZ*11~EB*B*IND*33***27*20****N*Y~MSG*Virtual Care Included For Specific Services~III*ZZ*11~EB*F*IND*33***23***VS*25*N*Y~MSG*Includes services provided by Client Specific Network~MSG*Amounts apply to both in-network and out-of-network~EB*F*IND*33***29***VS*25**N~MSG*Virtual Care Included For Specific Services~MSG*Amounts apply to both in-network and out-of-network~EB*F*IND*64***29***VS*20**N~MSG*Amounts apply to both in-network and out-of-network~EB*F*IND*64***29***VS*20**Y~MSG*Includes services provided by Client Specific Network~MSG*Amounts apply to both in-network and out-of-network~SE*313*0001~GE*1*1~IEA*1*967514133~",
+  "eligibilitySearchId": "019fbfaf-39d1-7873-9821-453365777e22",
+  "id": "ec_019fbfaf-39d1-7873-9821-4525e6ded760"
+}

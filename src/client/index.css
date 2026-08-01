@@ -1,0 +1,80 @@
+/* Clearance design system — SPEC §7.
+   The vernacular of itemized statements, EOBs, and ledgers. Cool paper and
+   ink, one structural accent (pine), one alert (brick). No blue, no shadows,
+   no gradients, radii ≤ 4px.
+
+   Type: IBM Plex Sans 400/500/600 for interface, IBM Plex Mono for every
+   number, timestamp, and code — always tabular-nums. Sentence case everywhere;
+   a single 11px tracked label per column header is the only all-caps. */
+
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+
+  --color-paper: #fbfbf9;   /* app background — cool off-white, not cream */
+  --color-surface: #f2f2ef; /* recessed panels, selected rows */
+  --color-ink: #14161a;     /* near-black, slightly cool */
+  --color-muted: #6e6f73;   /* secondary text, timestamps */
+  --color-rule: #deddd8;    /* hairlines — used constantly */
+  --color-pine: #2f4b3f;    /* structural accent: headers, active states */
+  --color-brick: #9b2c2c;   /* reserved for warnings only */
+
+  /* The only motion in the product: lines appearing in sequence. */
+  --animate-line-in: line-in 0.24s ease-out both;
+  @keyframes line-in {
+    from { opacity: 0; transform: translateY(3px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  --animate-blink: blink 1.1s steps(2, start) infinite;
+  @keyframes blink {
+    to { visibility: hidden; }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-paper font-sans text-ink;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  ::selection {
+    background: #dce5e0;
+  }
+  :where(:focus-visible) {
+    outline: 1.5px solid var(--color-pine);
+    outline-offset: 2px;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-rule) transparent;
+  }
+}
+
+/* Every figure, timestamp, and code. */
+@utility figures {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The single permitted all-caps label per column header. */
+@utility col-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}

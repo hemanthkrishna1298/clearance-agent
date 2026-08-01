@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "01KYZJK7K9KZ5YWVK7CGDFSB6E",
+    "outboundTraceId": "01KYZJK7K9KZ5YWVK7CGDFSB6E"
+  },
+  "controlNumber": "665261406",
+  "reassociationKey": "665261406",
+  "tradingPartnerServiceId": "CMS",
+  "provider": {
+    "providerName": "MEDICAL PROVIDER",
+    "entityIdentifier": "Provider",
+    "entityType": "Non-Person Entity",
+    "npi": "1999999984"
+  },
+  "subscriber": {
+    "memberId": "CMS12345678",
+    "firstName": "JANE",
+    "lastName": "DOE",
+    "gender": "F",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "dateOfBirth": "19550505",
+    "address": {
+      "address1": "101 MAIN ST",
+      "city": "SACRAMENTO",
+      "state": "CA",
+      "postalCode": "942030200"
+    }
+  },
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "CMS",
+    "payorIdentification": "CMS"
+  },
+  "planDateInformation": {
+    "coordinationOfBenefits": "20230101",
+    "benefit": "20230101",
+    "eligibility": "20241025"
+  },
+  "planStatus": [
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "88"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "30",
+        "42",
+        "45",
+        "48",
+        "49",
+        "69",
+        "76",
+        "83",
+        "A5",
+        "A7",
+        "AG",
+        "BT",
+        "BU",
+        "BV"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "30",
+        "2",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "3",
+        "33",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "42",
+        "50",
+        "51",
+        "52",
+        "53",
+        "67",
+        "69",
+        "73",
+        "76",
+        "83",
+        "86",
+        "98",
+        "A4",
+        "A6",
+        "A8",
+        "AI",
+        "AJ",
+        "AK",
+        "AL",
+        "BT",
+        "BU",
+        "BV",
+        "DM",
+        "UC"
+      ]
+    }
+  ],
+  "benefitsInformation": [
+    {
+      "code": "I",
+      "name": "Non-Covered",
+      "serviceTypeCodes": [
+        "41",
+        "54"
+      ],
+      "serviceTypes": [
+        "Routine (Preventive) Dental",
+        "Long Term Care"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "88"
+      ],
+      "serviceTypes": [
+        "Pharmacy"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "R",
+      "name": "Other or Additional Payor",
+      "insuranceTypeCode": "QM",
+      "insuranceType": "Qualified Medicare Beneficiary",
+      "planCoverage": "CA QMB Plan",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsDateInformation": {
+        "coordinationOfBenefits": "20230101"
+      }
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "30",
+        "42",
+        "45",
+        "48",
+        "49",
+        "69",
+        "76",
+        "83",
+        "A5",
+        "A7",
+        "AG",
+        "BT",
+        "BU",
+        "BV"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage",
+        "Home Health Care",
+        "Hospice",
+        "Hospital - Inpatient",
+        "Hospital - Room and Board",
+        "Maternity",
+        "Dialysis",
+        "Infertility",
+        "Psychiatric - Room and Board",
+        "Psychiatric - Inpatient",
+        "Skilled Nursing Care",
+        "Gynecological",
+        "Obstetrical",
+        "Obstetrical/Gynecological"
+      ],
+      "insuranceTypeCode": "MA",
+      "insuranceType": "Medicare Part A",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsDateInformation": {
+        "plan": "20190101"
+      },
+      "additionalInformation": [
+        {
+          "description": "0-Beneficiary insured due to age OASI"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "insuranceTypeCode": "QM",
+      "insuranceType": "Qualified Medicare Beneficiary",
+      "planCoverage": "Medicare Part A",
+      "timeQualifierCode": "26",
+      "timeQualifier": "Episode",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsDateInformation": {
+        "plan": "20240101-20241231"
+      }
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "30",
+        "2",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "3",
+        "33",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "42",
+        "50",
+        "51",
+        "52",
+        "53",
+        "67",
+        "69",
+        "73",
+        "76",
+        "83",
+        "86",
+        "98",
+        "A4",
+        "A6",
+        "A8",
+        "AI",
+        "AJ",
+        "AK",
+        "AL",
+        "BT",
+        "BU",
+        "BV",
+        "DM",
+        "UC"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage",
+        "Surgical",
+        "Diagnostic Dental",
+        "Periodontics",
+        "Restorative",
+        "Endodontics",
+        "Maxillofacial Prosthetics",
+        "Adjunctive Dental Services",
+        "Consultation",
+        "Chiropractic",
+        "Dental Crowns",
+        "Dental Accident",
+        "Orthodontics",
+        "Prosthodontics",
+        "Oral Surgery",
+        "Home Health Care",
+        "Hospital - Outpatient",
+        "Hospital - Emergency Accident",
+        "Hospital - Emergency Medical",
+        "Hospital - Ambulatory Surgical",
+        "Smoking Cessation",
+        "Maternity",
+        "Diagnostic Medical",
+        "Dialysis",
+        "Infertility",
+        "Emergency Services",
+        "Professional (Physician) Visit - Office",
+        "Psychiatric",
+        "Psychotherapy",
+        "Psychiatric - Outpatient",
+        "Substance Abuse",
+        "Alcoholism",
+        "Drug Addiction",
+        "Vision (Optometry)",
+        "Gynecological",
+        "Obstetrical",
+        "Obstetrical/Gynecological",
+        "Durable Medical Equipment",
+        "Urgent Care"
+      ],
+      "insuranceTypeCode": "MB",
+      "insuranceType": "Medicare Part B",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsDateInformation": {
+        "plan": "20190101"
+      },
+      "additionalInformation": [
+        {
+          "description": "0-Beneficiary insured due to age OASI"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "insuranceTypeCode": "QM",
+      "insuranceType": "Qualified Medicare Beneficiary",
+      "planCoverage": "Medicare Part B",
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "0",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsDateInformation": {
+        "plan": "20240101-20241231"
+      }
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "insuranceTypeCode": "QM",
+      "insuranceType": "Qualified Medicare Beneficiary",
+      "planCoverage": "Medicare Part B",
+      "timeQualifierCode": "27",
+      "timeQualifier": "Visit",
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsDateInformation": {
+        "plan": "20240101-20241231"
+      }
+    },
+    {
+      "code": "R",
+      "name": "Other or Additional Payor",
+      "serviceTypeCodes": [
+        "88"
+      ],
+      "serviceTypes": [
+        "Pharmacy"
+      ],
+      "insuranceTypeCode": "OT",
+      "insuranceType": "Other",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsAdditionalInformation": {
+        "planNumber": "A0505",
+        "planNetworkIdNumber": "555"
+      },
+      "benefitsDateInformation": {
+        "benefit": "20230101"
+      },
+      "benefitsRelatedEntity": {
+        "entityIdentifier": "Payer",
+        "entityType": "Non-Person Entity",
+        "entityName": "UHC OF CALIFORNIA",
+        "address": {
+          "address1": "202 Main St",
+          "city": "Sacramento",
+          "state": "CA",
+          "postalCode": "94203"
+        },
+        "contactInformation": {
+          "contacts": [
+            {
+              "communicationMode": "Telephone",
+              "communicationNumber": "8006446644"
+            },
+            {
+              "communicationMode": "Uniform Resource Locator (URL)",
+              "communicationNumber": "UHC.com/Medicare"
+            }
+          ]
+        }
+      },
+      "benefitsRelatedEntities": [
+        {
+          "entityIdentifier": "Payer",
+          "entityType": "Non-Person Entity",
+          "entityName": "UHC OF CALIFORNIA",
+          "address": {
+            "address1": "202 Main St",
+            "city": "Sacramento",
+            "state": "CA",
+            "postalCode": "94203"
+          },
+          "contactInformation": {
+            "contacts": [
+              {
+                "communicationMode": "Telephone",
+                "communicationNumber": "8006446644"
+              },
+              {
+                "communicationMode": "Uniform Resource Locator (URL)",
+                "communicationNumber": "UHC.com/Medicare"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "U",
+      "name": "Contact Following Entity for Eligibility or Benefit Information",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "insuranceTypeCode": "HN",
+      "insuranceType": "Health Maintenance Organization (HMO) - Medicare Risk",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsAdditionalInformation": {
+        "planNumber": "A0505",
+        "planNetworkIdNumber": "555"
+      },
+      "benefitsDateInformation": {
+        "coordinationOfBenefits": "20230101"
+      },
+      "benefitsRelatedEntity": {
+        "entityIdentifier": "Primary Payer",
+        "entityType": "Non-Person Entity",
+        "entityName": "UHC OF CALIFORNIA",
+        "address": {
+          "address1": "202 Main St",
+          "city": "Sacramento",
+          "state": "CA",
+          "postalCode": "94203"
+        },
+        "contactInformation": {
+          "contacts": [
+            {
+              "communicationMode": "Telephone",
+              "communicationNumber": "8006446644"
+            },
+            {
+              "communicationMode": "Uniform Resource Locator (URL)",
+              "communicationNumber": "UHC.com/Medicare"
+            }
+          ]
+        }
+      },
+      "benefitsRelatedEntities": [
+        {
+          "entityIdentifier": "Primary Payer",
+          "entityType": "Non-Person Entity",
+          "entityName": "UHC OF CALIFORNIA",
+          "address": {
+            "address1": "202 Main St",
+            "city": "Sacramento",
+            "state": "CA",
+            "postalCode": "94203"
+          },
+          "contactInformation": {
+            "contacts": [
+              {
+                "communicationMode": "Telephone",
+                "communicationNumber": "8006446644"
+              },
+              {
+                "communicationMode": "Uniform Resource Locator (URL)",
+                "communicationNumber": "UHC.com/Medicare"
+              }
+            ]
+          }
+        }
+      ],
+      "additionalInformation": [
+        {
+          "description": "MA Bill Option Code - A"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260801*2110*^*00501*665261406*0*T*`~GS*HB*STEDI*117151744*20260801*211003*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*01KYZJK7K9KZ5YWVK7CGDFSB6E*20260325*0901~HL*1**20*1~NM1*PR*2*CMS*****PI*CMS~HL*2*1*21*1~NM1*1P*2*MEDICAL PROVIDER*****XX*1999999984~HL*3*2*22*0~NM1*IL*1*DOE*JANE****MI*CMS12345678~N3*101 MAIN ST~N4*SACRAMENTO*CA*942030200~DMG*D8*19550505*F~DTP*307*D8*20241025~EB*I**41^54*********W~EB*1**88*********W~EB*R***QM*CA QMB Plan*******W~DTP*290*D8*20230101~EB*1**30^42^45^48^49^69^76^83^A5^A7^AG^BT^BU^BV*MA********W~DTP*291*D8*20190101~MSG*0-Beneficiary insured due to age OASI~EB*C**30*QM*Medicare Part A*26*0*****W~DTP*291*RD8*20240101-20241231~EB*1**30^2^23^24^25^26^27^28^3^33^36^37^38^39^40^42^50^51^52^53^67^69^73^76^83^86^98^A4^A6^A8^AI^AJ^AK^AL^BT^BU^BV^DM^UC*MB********W~DTP*291*D8*20190101~MSG*0-Beneficiary insured due to age OASI~EB*C**30*QM*Medicare Part B*23*0*****W~DTP*291*RD8*20240101-20241231~EB*A**30*QM*Medicare Part B*27**0****W~DTP*291*RD8*20240101-20241231~EB*R**88*OT********W~REF*18*A0505~REF*N6*555~DTP*292*D8*20230101~LS*2120~NM1*PR*2*UHC OF CALIFORNIA~N3*202 Main St~N4*Sacramento*CA*94203~PER*IC**TE*8006446644*UR*UHC.com/Medicare~LE*2120~EB*U**30*HN********W~REF*18*A0505~REF*N6*555~DTP*290*D8*20230101~MSG*MA Bill Option Code - A~LS*2120~NM1*PRP*2*UHC OF CALIFORNIA~N3*202 Main St~N4*Sacramento*CA*94203~PER*IC**TE*8006446644*UR*UHC.com/Medicare~LE*2120~SE*50*0001~GE*1*1~IEA*1*665261406~",
+  "eligibilitySearchId": "019fbf29-9e68-7c93-a486-58cc1a2cfb71",
+  "id": "ec_019fbf29-9e68-7c93-a486-58bec0e770bd"
+}

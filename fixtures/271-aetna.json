@@ -1,0 +1,544 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "01KYZSZCAHRNB7CCSWQ9VX1G1D",
+    "outboundTraceId": "01KYZSZCAHRNB7CCSWQ9VX1G1D"
+  },
+  "controlNumber": "239656774",
+  "reassociationKey": "239656774",
+  "tradingPartnerServiceId": "60054",
+  "provider": {
+    "providerName": "MEDICAL PROVIDER",
+    "entityIdentifier": "Provider",
+    "entityType": "Non-Person Entity",
+    "npi": "1999999984"
+  },
+  "subscriber": {
+    "memberId": "AETNA12345",
+    "firstName": "JANE",
+    "lastName": "DOE",
+    "gender": "F",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "dateOfBirth": "20040404",
+    "groupNumber": "111222333444555",
+    "planNumber": "1122334",
+    "address": {
+      "address1": "101 MAIN ST",
+      "city": "TRENTON",
+      "state": "NJ",
+      "postalCode": "08601"
+    }
+  },
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "AETNA INC",
+    "payorIdentification": "953402799"
+  },
+  "planInformation": {
+    "planNumber": "1122334",
+    "groupNumber": "111222333444555",
+    "groupDescription": "New Jersey Plan"
+  },
+  "planDateInformation": {
+    "planBegin": "20240401",
+    "service": "20240917"
+  },
+  "planStatus": [
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "Gold Plan",
+      "serviceTypeCodes": [
+        "30"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "1",
+        "33",
+        "47",
+        "48",
+        "50",
+        "86",
+        "98",
+        "UC",
+        "MH",
+        "AL"
+      ]
+    }
+  ],
+  "benefitsInformation": [
+    {
+      "code": "W",
+      "name": "Other Source of Data",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable",
+      "benefitsRelatedEntity": {
+        "entityIdentifier": "Payer",
+        "entityType": "Non-Person Entity",
+        "entityName": "Aetna",
+        "address": {
+          "address1": "202 Main St",
+          "city": "El Paso",
+          "state": "TX",
+          "postalCode": "79998"
+        }
+      },
+      "benefitsRelatedEntities": [
+        {
+          "entityIdentifier": "Payer",
+          "entityType": "Non-Person Entity",
+          "entityName": "Aetna",
+          "address": {
+            "address1": "202 Main St",
+            "city": "El Paso",
+            "state": "TX",
+            "postalCode": "79998"
+          }
+        }
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "coverageLevelCode": "EMP",
+      "coverageLevel": "Employee Only",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "insuranceTypeCode": "PR",
+      "insuranceType": "Preferred Provider Organization (PPO)",
+      "planCoverage": "Gold Plan",
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "25",
+      "timeQualifier": "Contract",
+      "benefitAmount": "500",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsDateInformation": {
+        "planBegin": "20240401"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "500",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "25",
+      "timeQualifier": "Contract",
+      "benefitAmount": "7000",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "7000",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "25",
+      "timeQualifier": "Contract",
+      "benefitAmount": "1000",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "benefitsDateInformation": {
+        "planBegin": "20240401"
+      }
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "1000",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "25",
+      "timeQualifier": "Contract",
+      "benefitAmount": "14000",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "29",
+      "timeQualifier": "Remaining",
+      "benefitAmount": "14000",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "coverageLevelCode": "EMP",
+      "coverageLevel": "Employee Only",
+      "serviceTypeCodes": [
+        "1",
+        "33",
+        "47",
+        "48",
+        "50",
+        "86",
+        "98",
+        "UC",
+        "MH",
+        "AL"
+      ],
+      "serviceTypes": [
+        "Medical Care",
+        "Chiropractic",
+        "Hospital",
+        "Hospital - Inpatient",
+        "Hospital - Outpatient",
+        "Emergency Services",
+        "Professional (Physician) Visit - Office",
+        "Urgent Care",
+        "Mental Health",
+        "Vision (Optometry)"
+      ],
+      "inPlanNetworkIndicatorCode": "W",
+      "inPlanNetworkIndicator": "Not Applicable"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "EMP",
+      "coverageLevel": "Employee Only",
+      "serviceTypeCodes": [
+        "33",
+        "86",
+        "98",
+        "MH",
+        "UC"
+      ],
+      "serviceTypes": [
+        "Chiropractic",
+        "Emergency Services",
+        "Professional (Physician) Visit - Office",
+        "Mental Health",
+        "Urgent Care"
+      ],
+      "benefitPercent": "0",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Chiropractic"
+        },
+        {
+          "description": "Office Visits"
+        },
+        {
+          "description": "Urgent Care"
+        },
+        {
+          "description": "Walk in Clinic"
+        },
+        {
+          "description": "Mental Health (outpatient)"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "EMP",
+      "coverageLevel": "Employee Only",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitPercent": "0.2",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Emergency Room"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "EMP",
+      "coverageLevel": "Employee Only",
+      "serviceTypeCodes": [
+        "48",
+        "50",
+        "MH"
+      ],
+      "serviceTypes": [
+        "Hospital - Inpatient",
+        "Hospital - Outpatient",
+        "Mental Health"
+      ],
+      "benefitPercent": "0.2",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "IP Hospital Room and Board"
+        },
+        {
+          "description": "IP Hospital Miscellaneous"
+        },
+        {
+          "description": "OP Hospital Miscellaneous"
+        },
+        {
+          "description": "Mental Health (inpatient)"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "EMP",
+      "coverageLevel": "Employee Only",
+      "serviceTypeCodes": [
+        "33"
+      ],
+      "serviceTypes": [
+        "Chiropractic"
+      ],
+      "benefitAmount": "25",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Chiropractic"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "EMP",
+      "coverageLevel": "Employee Only",
+      "serviceTypeCodes": [
+        "98",
+        "MH",
+        "UC"
+      ],
+      "serviceTypes": [
+        "Professional (Physician) Visit - Office",
+        "Mental Health",
+        "Urgent Care"
+      ],
+      "benefitAmount": "30",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Office Visits"
+        },
+        {
+          "description": "Walk in Clinic"
+        },
+        {
+          "description": "Mental Health (outpatient)"
+        }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "EMP",
+      "coverageLevel": "Employee Only",
+      "serviceTypeCodes": [
+        "86",
+        "UC"
+      ],
+      "serviceTypes": [
+        "Emergency Services",
+        "Urgent Care"
+      ],
+      "benefitAmount": "40",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Urgent Care"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "EMP",
+      "coverageLevel": "Employee Only",
+      "serviceTypeCodes": [
+        "33",
+        "48",
+        "50",
+        "86",
+        "98",
+        "MH",
+        "UC"
+      ],
+      "serviceTypes": [
+        "Chiropractic",
+        "Hospital - Inpatient",
+        "Hospital - Outpatient",
+        "Emergency Services",
+        "Professional (Physician) Visit - Office",
+        "Mental Health",
+        "Urgent Care"
+      ],
+      "benefitPercent": "0.5",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Chiropractic"
+        },
+        {
+          "description": "IP Hospital Room and Board"
+        },
+        {
+          "description": "IP Hospital Miscellaneous"
+        },
+        {
+          "description": "Office Visits"
+        },
+        {
+          "description": "Urgent Care"
+        },
+        {
+          "description": "Walk in Clinic"
+        },
+        {
+          "description": "OP Hospital Miscellaneous"
+        },
+        {
+          "description": "Mental Health (inpatient)"
+        },
+        {
+          "description": "Mental Health (outpatient)"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "EMP",
+      "coverageLevel": "Employee Only",
+      "serviceTypeCodes": [
+        "86"
+      ],
+      "serviceTypes": [
+        "Emergency Services"
+      ],
+      "benefitPercent": "0.2",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Emergency Room"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260801*2319*^*00501*239656774*0*T*`~GS*HB*STEDI*117151744*20260801*231901*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*01KYZSZCAHRNB7CCSWQ9VX1G1D*20260325*0901~HL*1**20*1~NM1*PR*2*AETNA INC*****PI*953402799~HL*2*1*21*1~NM1*1P*2*MEDICAL PROVIDER*****XX*1999999984~HL*3*2*22*0~NM1*IL*1*DOE*JANE****MI*AETNA12345~REF*6P*111222333444555~REF*18*1122334~REF*6P*111222333444555*New Jersey Plan~REF*18*1122334~N3*101 MAIN ST~N4*TRENTON*NJ*08601~DMG*D8*20040404*F~DTP*346*D8*20240401~DTP*472*D8*20240917~EB*W***********W~LS*2120~NM1*PR*2*Aetna~N3*202 Main St~N4*El Paso*TX*79998~LE*2120~EB*1*EMP*30*PR*Gold Plan*******W~EB*C*IND*30***25*500*****Y~DTP*346*D8*20240401~EB*C*IND*30***29*500*****Y~EB*G*IND*30***25*7000*****Y~EB*G*IND*30***29*7000*****Y~EB*C*IND*30***25*1000*****N~DTP*346*D8*20240401~EB*C*IND*30***29*1000*****N~EB*G*IND*30***25*14000*****N~EB*G*IND*30***29*14000*****N~EB*1*EMP*1^33^47^48^50^86^98^UC^MH^AL*********W~EB*A*EMP*33^86^98^MH^UC*****0****Y~MSG*Chiropractic~MSG*Office Visits~MSG*Urgent Care~MSG*Walk in Clinic~MSG*Mental Health (outpatient)~EB*A*EMP*86*****.2****Y~MSG*Emergency Room~EB*A*EMP*48^50^MH*****.2****Y~MSG*IP Hospital Room and Board~MSG*IP Hospital Miscellaneous~MSG*OP Hospital Miscellaneous~MSG*Mental Health (inpatient)~EB*B*EMP*33****25*****Y~MSG*Chiropractic~EB*B*EMP*98^MH^UC****30*****Y~MSG*Office Visits~MSG*Walk in Clinic~MSG*Mental Health (outpatient)~EB*B*EMP*86^UC****40*****Y~MSG*Urgent Care~EB*A*EMP*33^48^50^86^98^MH^UC*****.5****N~MSG*Chiropractic~MSG*IP Hospital Room and Board~MSG*IP Hospital Miscellaneous~MSG*Office Visits~MSG*Urgent Care~MSG*Walk in Clinic~MSG*OP Hospital Miscellaneous~MSG*Mental Health (inpatient)~MSG*Mental Health (outpatient)~EB*A*EMP*86*****.2****N~MSG*Emergency Room~SE*69*0001~GE*1*1~IEA*1*239656774~",
+  "eligibilitySearchId": "019fbf9f-b151-7582-a244-f62bfb85df90",
+  "id": "ec_019fbf9f-b150-71b1-80f8-c44f2ca21ac5"
+}

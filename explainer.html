@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Clearance — how it works</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --paper: #fbfbf9; --surface: #f2f2ef; --ink: #14161a; --muted: #6e6f73;
+    --rule: #deddd8; --pine: #2f4b3f; --brick: #9b2c2c;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--paper); color: var(--ink);
+    font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 14px; line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+  .mono { font-family: 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; }
+  .page { max-width: 1120px; margin: 0 auto; padding: 32px 32px 48px; }
+  .label { font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+  header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--rule); padding-bottom: 14px; }
+  header h1 { font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+  header .sub { font-size: 13px; color: var(--muted); }
+
+  /* ---------- pipeline diagram ---------- */
+  .flow { display: flex; align-items: stretch; gap: 0; margin-top: 26px; }
+  .arrow { display: flex; align-items: center; padding: 0 6px; color: var(--muted); font-size: 20px; font-family: 'IBM Plex Mono', monospace; }
+  .node { flex: 1; border: 1px solid var(--rule); background: #fff; display: flex; flex-direction: column; min-width: 0; }
+  .node .tech {
+    font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: .04em;
+    padding: 6px 10px; border-bottom: 1px solid var(--rule); background: var(--surface); color: var(--pine);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .node .tech .glyph { font-size: 13px; color: var(--ink); }
+  .node .body { padding: 10px 12px 12px; }
+  .node b { display: block; font-size: 13.5px; font-weight: 600; letter-spacing: -0.01em; }
+  .node p { margin-top: 3px; font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+  .node.gate { border-color: var(--pine); }
+  .node.gate .tech { background: var(--pine); color: #fff; }
+
+  /* recovery loop under the stedi node */
+  .loopwrap { position: relative; }
+  .loop {
+    margin: 8px 10px 10px; border: 1px dashed var(--brick); padding: 7px 9px;
+    font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: var(--brick); line-height: 1.7;
+  }
+  .loop .ok { color: var(--pine); }
+  .loop .t { color: var(--muted); }
+
+  /* down connector + medplum bar */
+  .down { display: flex; justify-content: space-between; padding: 0 60px; }
+  .down span { color: var(--muted); font-size: 18px; font-family: 'IBM Plex Mono', monospace; padding: 2px 0; }
+  .medplum { border: 1px solid var(--ink); background: #fff; display: flex; align-items: center; gap: 14px; padding: 12px 16px; }
+  .medplum .tech { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--pine); white-space: nowrap; }
+  .medplum b { font-size: 13.5px; white-space: nowrap; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }
+  .chips span { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; border: 1px solid var(--rule); background: var(--surface); padding: 3px 8px; white-space: nowrap; }
+  .chips span.hot { border-color: var(--pine); color: var(--pine); }
+
+  /* ---------- lower band: math viz + guardrails ---------- */
+  .band { display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; margin-top: 30px; }
+  .panel { border: 1px solid var(--rule); background: #fff; }
+  .panel .head { padding: 8px 14px; border-bottom: 1px solid var(--rule); background: var(--surface); }
+  .panel .pad { padding: 14px 16px 16px; }
+
+  /* bar contrast */
+  .barrow { display: grid; grid-template-columns: 150px 1fr 90px; align-items: center; gap: 12px; margin-top: 12px; }
+  .barrow .who { font-size: 12px; line-height: 1.3; }
+  .barrow .who small { display: block; color: var(--muted); font-size: 10.5px; }
+  .track { height: 26px; background: var(--surface); border: 1px solid var(--rule); position: relative; }
+  .fill { position: absolute; inset: 0 auto 0 0; }
+  .fill.naive { width: 37.5%; background: repeating-linear-gradient(135deg, #fff, #fff 4px, rgba(155,44,44,.25) 4px, rgba(155,44,44,.25) 8px); border-right: 2px solid var(--brick); }
+  .fill.real { width: 100%; background: var(--pine); }
+  .amt { font-family: 'IBM Plex Mono', monospace; font-size: 15px; text-align: right; }
+  .amt.bad { color: var(--brick); }
+  .amt.good { font-weight: 500; }
+  .mathnote { margin-top: 12px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 10px; }
+  .eq { font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; color: var(--ink); margin-top: 6px; }
+  .eq .p { color: var(--pine); }
+
+  /* guardrails */
+  .guard { display: flex; flex-direction: column; }
+  .grow { display: grid; grid-template-columns: 44px 1fr; gap: 12px; padding: 11px 14px; border-bottom: 1px solid var(--rule); align-items: center; }
+  .grow:last-child { border-bottom: none; }
+  .gicon {
+    width: 44px; height: 44px; border: 1px solid var(--rule); background: var(--surface);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: var(--pine);
+  }
+  .gicon.b { color: var(--brick); }
+  .grow b { font-size: 13px; }
+  .grow p { font-size: 11.5px; color: var(--muted); margin-top: 1px; }
+
+  footer { margin-top: 26px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 20px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <span class="label">Clearance · YC × Medplum Hackathon 2026</span>
+      <h1>What will this cost me? — answered before the visit, not six weeks after.</h1>
+    </div>
+    <span class="sub mono">live payer data · deterministic math · voice</span>
+  </header>
+
+  <!-- ================= PIPELINE ================= -->
+  <div class="flow">
+    <div class="node">
+      <div class="tech">medplum · fhir <span class="glyph">▤</span></div>
+      <div class="body"><b>Clearance queue</b>
+        <p>Real Patients, Coverages &amp; Appointments read from the FHIR store.</p></div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node">
+      <div class="tech">medplum · $validate-code <span class="glyph">✓</span></div>
+      <div class="body"><b>Code grounding</b>
+        <p>"colonoscopy" → CPT 45378, verified against terminology. Unverified codes <span style="color:var(--brick)">halt</span>.</p></div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node loopwrap">
+      <div class="tech">stedi · 270/271 <span class="glyph">⇄</span></div>
+      <div class="body"><b>Live eligibility</b>
+        <p>Real payer round-trip. Raw 271 stays viewable.</p></div>
+      <div class="loop">✕ AAA 73 rejection<br/><span class="t">↳</span> diagnose · correct<br/><span class="ok">✓ retry → active coverage</span></div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node">
+      <div class="tech">typescript engine <span class="glyph">Σ</span></div>
+      <div class="body"><b>Deterministic estimate</b>
+        <p>Deductible → coinsurance → OOP cap. Unit-tested code. <b style="display:inline;font-size:11.5px">No model touches money.</b></p></div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node">
+      <div class="tech">claude opus 4.8 <span class="glyph">¶</span></div>
+      <div class="body"><b>Plain-language brief</b>
+        <p>Explains the computed figures + anticipates patient questions. Can't invent a number.</p></div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node gate">
+      <div class="tech">operator <span class="glyph">⚑</span></div>
+      <div class="body"><b>Human review gate</b>
+        <p>Approve the AI call, edit the script, or take the call yourself.</p></div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node">
+      <div class="tech">deepgram + sonnet 5 <span class="glyph">☎</span></div>
+      <div class="body"><b>Voice call</b>
+        <p>Flux STT · Aura-2 voice. One tool: <span class="mono" style="font-size:10.5px">getEstimate()</span> — it reads our number.</p></div>
+    </div>
+  </div>
+
+  <div class="down"><span>↓</span><span>↓</span><span>↓</span><span>↓</span><span>↓</span></div>
+
+  <div class="medplum">
+    <span class="tech">medplum · fhir r4</span>
+    <b>System of record — every action writes back</b>
+    <div class="chips">
+      <span>CoverageEligibilityRequest</span>
+      <span>CoverageEligibilityResponse</span>
+      <span>Communication <i style="font-style:normal;color:var(--muted)">(transcript)</i></span>
+      <span class="hot">Provenance × every step</span>
+    </div>
+  </div>
+
+  <!-- ================= MATH + GUARDRAILS ================= -->
+  <div class="band">
+    <div class="panel">
+      <div class="head"><span class="label">Why the math is the product — Priya's colonoscopy, $1,200 allowed</span></div>
+      <div class="pad">
+        <div class="barrow">
+          <div class="who">Flat-percentage tool<small>(or an LLM doing arithmetic)</small></div>
+          <div class="track"><div class="fill naive"></div></div>
+          <div class="amt bad">$240</div>
+        </div>
+        <div class="barrow">
+          <div class="who">Clearance<small>deterministic engine, real 271</small></div>
+          <div class="track"><div class="fill real"></div></div>
+          <div class="amt good">$640</div>
+        </div>
+        <div class="mathnote">
+          Her plan says "20% coinsurance" — but the live 271 shows a <b>$500 deductible with $0 met</b>.
+          <div class="eq">$500 <span class="p">deductible</span> + 20% × $700 = $140 <span class="p">coinsurance</span> → <b>$640</b> <span style="color:var(--muted)">(2.7× the naive answer)</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel guard">
+      <div class="head"><span class="label">Guardrails</span></div>
+      <div class="grow"><div class="gicon">Σ≠¶</div><div><b>Models never compute money</b><p>Claude extracts &amp; explains; TypeScript calculates; the voice agent can only read the result.</p></div></div>
+      <div class="grow"><div class="gicon b">✕</div><div><b>Ungrounded codes stop the line</b><p>CPT proposals must pass $validate-code or the case routes to human review.</p></div></div>
+      <div class="grow"><div class="gicon">⚑</div><div><b>Humans own the patient boundary</b><p>Autonomous up to patient contact — then an operator approves, edits, or dials.</p></div></div>
+      <div class="grow"><div class="gicon">▤</div><div><b>Everything is auditable FHIR</b><p>Per-action Provenance in Medplum — the activity log <i>is</i> the audit trail.</p></div></div>
+    </div>
+  </div>
+
+  <footer>
+    <span>Estimate basis is disclosed: benefits as of today + the practice's standard rate — a 271 never carries the negotiated rate.</span>
+    <span class="mono">stedi · medplum · claude · deepgram · typescript</span>
+  </footer>
+
+</div>
+</body>
+</html>

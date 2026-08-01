@@ -1,0 +1,616 @@
+{
+  "meta": {
+    "senderId": "STEDI",
+    "submitterId": "117151744",
+    "applicationMode": "test",
+    "traceId": "01KYZJK4PS1CESGH2Y73FV4V64",
+    "outboundTraceId": "01KYZJK4PS1CESGH2Y73FV4V64"
+  },
+  "controlNumber": "149415926",
+  "reassociationKey": "149415926",
+  "tradingPartnerServiceId": "62308",
+  "provider": {
+    "providerName": "Provider Name",
+    "entityIdentifier": "Provider",
+    "entityType": "Non-Person Entity",
+    "npi": "1999999984"
+  },
+  "subscriber": {
+    "memberId": "23456789100",
+    "firstName": "James",
+    "lastName": "Jones",
+    "gender": "M",
+    "entityIdentifier": "Insured or Subscriber",
+    "entityType": "Person",
+    "dateOfBirth": "19910202",
+    "groupNumber": "00123874",
+    "address": {
+      "address1": "123 HOMEDALE CT",
+      "city": "MIAMI",
+      "state": "FL",
+      "postalCode": "331792424"
+    }
+  },
+  "payer": {
+    "entityIdentifier": "Payer",
+    "entityType": "Non-Person Entity",
+    "name": "CHLIC",
+    "federalTaxpayersIdNumber": "591056496",
+    "contactInformation": {
+      "contacts": [
+        {
+          "communicationMode": "Telephone",
+          "communicationNumber": "8664942111"
+        },
+        {
+          "communicationMode": "Uniform Resource Locator (URL)",
+          "communicationNumber": "cignaforhcp.cigna.com"
+        }
+      ]
+    }
+  },
+  "planInformation": {
+    "groupNumber": "00123874",
+    "groupDescription": "ACME, Inc."
+  },
+  "planDateInformation": {
+    "planBegin": "20240101",
+    "planEnd": "20241231",
+    "eligibilityBegin": "20230101"
+  },
+  "planStatus": [
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "5",
+        "BL",
+        "71",
+        "52",
+        "62",
+        "84",
+        "12",
+        "BN",
+        "4",
+        "BQ",
+        "BK",
+        "2",
+        "82",
+        "98",
+        "6",
+        "86",
+        "BD",
+        "51",
+        "69",
+        "3",
+        "75",
+        "81",
+        "17",
+        "80",
+        "76",
+        "BG",
+        "18",
+        "78",
+        "79",
+        "48",
+        "A3",
+        "56",
+        "13",
+        "A1",
+        "BR",
+        "73",
+        "8",
+        "7",
+        "A0",
+        "97",
+        "50",
+        "BF",
+        "19",
+        "AD",
+        "BH",
+        "AF",
+        "53",
+        "AE",
+        "UC",
+        "AG",
+        "33",
+        "AB",
+        "99",
+        "64",
+        "65",
+        "1",
+        "96",
+        "47",
+        "A9"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "Advantage Pharmacy",
+      "serviceTypeCodes": [
+        "88"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "MH"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "planDetails": "Open Access Plus",
+      "serviceTypeCodes": [
+        "30"
+      ]
+    },
+    {
+      "statusCode": "1",
+      "status": "Active Coverage",
+      "serviceTypeCodes": [
+        "89",
+        "92",
+        "91",
+        "90",
+        "9",
+        "70"
+      ]
+    }
+  ],
+  "benefitsInformation": [
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "5",
+        "BL",
+        "71",
+        "52",
+        "62",
+        "84",
+        "12",
+        "BN",
+        "4",
+        "BQ",
+        "BK",
+        "2",
+        "82",
+        "98",
+        "6",
+        "86",
+        "BD",
+        "51",
+        "69",
+        "3",
+        "75",
+        "81",
+        "17",
+        "80",
+        "76",
+        "BG",
+        "18",
+        "78",
+        "79",
+        "48",
+        "A3",
+        "56",
+        "13",
+        "A1",
+        "BR",
+        "73",
+        "8",
+        "7",
+        "A0",
+        "97",
+        "50",
+        "BF",
+        "19",
+        "AD",
+        "BH",
+        "AF",
+        "53",
+        "AE",
+        "UC",
+        "AG",
+        "33",
+        "AB",
+        "99",
+        "64",
+        "65",
+        "1",
+        "96",
+        "47",
+        "A9"
+      ],
+      "serviceTypes": [
+        "Diagnostic Lab",
+        "Cardiac",
+        "Audiology Exam",
+        "Hospital - Emergency Medical",
+        "MRI/CAT Scan",
+        "Abortion",
+        "Durable Medical Equipment Purchase",
+        "Gastrointestinal",
+        "Diagnostic X-Ray",
+        "Neurology",
+        "Orthopedic",
+        "Surgical",
+        "Family Planning",
+        "Professional (Physician) Visit - Office",
+        "Radiation Therapy",
+        "Emergency Services",
+        "Cognitive Therapy",
+        "Hospital - Emergency Accident",
+        "Maternity",
+        "Consultation",
+        "Prosthetic Device",
+        "Routine Physical",
+        "Pre-Admission Testing",
+        "Immunizations",
+        "Dialysis",
+        "Cardiac Rehabilitation",
+        "Durable Medical Equipment Rental",
+        "Chemotherapy",
+        "Allergy Testing",
+        "Hospital - Inpatient",
+        "Professional (Physician) Visit - Home",
+        "Medically Related Transportation",
+        "Ambulatory Service Center Facility",
+        "Professional (Physician) Visit - Nursing Home",
+        "Eye",
+        "Diagnostic Medical",
+        "Surgical Assistance",
+        "Anesthesia",
+        "Professional (Physician) Visit - Outpatient",
+        "Anesthesiologist",
+        "Hospital - Outpatient",
+        "Pulmonary Rehabilitation",
+        "Pneumonia Vaccine",
+        "Occupational Therapy",
+        "Pediatric",
+        "Speech Therapy",
+        "Hospital - Ambulatory Surgical",
+        "Physical Medicine",
+        "Urgent Care",
+        "Skilled Nursing Care",
+        "Chiropractic",
+        "Rehabilitation - Inpatient",
+        "Professional (Physician) Visit - Inpatient",
+        "Acupuncture",
+        "Newborn Care",
+        "Medical Care",
+        "Professional (Physician)",
+        "Hospital",
+        "Rehabilitation"
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "88"
+      ],
+      "serviceTypes": [
+        "Pharmacy"
+      ],
+      "planCoverage": "Advantage Pharmacy"
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "MH"
+      ],
+      "serviceTypes": [
+        "Mental Health"
+      ]
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "planCoverage": "Open Access Plus",
+      "additionalInformation": [
+        {
+          "description": "Complete Care Management"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "7500",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "15000",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Copay does apply to member's out-of-pocket maximum"
+        },
+        {
+          "description": "Deductible does apply to member's out-of-pocket maximum"
+        },
+        {
+          "description": "Coinsurance does apply to member's out-of-pocket maximum"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "15000",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "30000",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No",
+      "additionalInformation": [
+        {
+          "description": "Coinsurance does apply to member's out-of-pocket maximum"
+        },
+        {
+          "description": "Deductible does apply to member's out-of-pocket maximum"
+        },
+        {
+          "description": "Copay does apply to member's out-of-pocket maximum"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "6000",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Coinsurance does apply to member's out-of-pocket maximum"
+        },
+        {
+          "description": "Copay does apply to member's out-of-pocket maximum"
+        },
+        {
+          "description": "Deductible does apply to member's out-of-pocket maximum"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "FAM",
+      "coverageLevel": "Family",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "500",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Out of Pocket (Stop Loss)",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "3000",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        },
+        {
+          "description": "Copay does apply to member's out-of-pocket maximum"
+        },
+        {
+          "description": "Coinsurance does apply to member's out-of-pocket maximum"
+        },
+        {
+          "description": "Deductible does apply to member's out-of-pocket maximum"
+        }
+      ]
+    },
+    {
+      "code": "C",
+      "name": "Deductible",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "timeQualifierCode": "23",
+      "timeQualifier": "Calendar Year",
+      "benefitAmount": "250",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "additionalInformation": [
+        {
+          "description": "Includes services provided by Client Specific Network"
+        }
+      ]
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "benefitPercent": "0.1",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "A",
+      "name": "Co-Insurance",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "30"
+      ],
+      "serviceTypes": [
+        "Health Benefit Plan Coverage"
+      ],
+      "benefitPercent": "0.5",
+      "inPlanNetworkIndicatorCode": "N",
+      "inPlanNetworkIndicator": "No"
+    },
+    {
+      "code": "1",
+      "name": "Active Coverage",
+      "serviceTypeCodes": [
+        "89",
+        "92",
+        "91",
+        "90",
+        "9",
+        "70"
+      ],
+      "serviceTypes": [
+        "Free Standing Prescription Drug",
+        "Generic Prescription Drug",
+        "Brand Name Prescription Drug",
+        "Mail Order Prescription Drug",
+        "Other Medical",
+        "Transplants"
+      ],
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes"
+    },
+    {
+      "code": "B",
+      "name": "Co-Payment",
+      "coverageLevelCode": "IND",
+      "coverageLevel": "Individual",
+      "serviceTypeCodes": [
+        "89",
+        "91"
+      ],
+      "serviceTypes": [
+        "Free Standing Prescription Drug",
+        "Brand Name Prescription Drug"
+      ],
+      "benefitAmount": "35",
+      "authOrCertIndicator": "N",
+      "inPlanNetworkIndicatorCode": "Y",
+      "inPlanNetworkIndicator": "Yes",
+      "benefitsServiceDelivery": [
+        {
+          "timePeriodQualifierCode": "7",
+          "timePeriodQualifier": "Day",
+          "numOfPeriods": "34"
+        }
+      ],
+      "additionalInformation": [
+        {
+          "description": "Women's Contraceptive Preferred 30 Day"
+        },
+        {
+          "description": "Preferred 30 Day"
+        },
+        {
+          "description": "Mail Order is required for Specialty Drugs"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "x12": "ISA*00*          *00*          *ZZ*STEDI          *01*117151744      *260801*2110*^*00501*149415926*0*T*`~GS*HB*STEDI*117151744*20260801*211000*1*X*005010X279A1~ST*271*0001*005010X279A1~BHT*0022*11*01KYZJK4PS1CESGH2Y73FV4V64*20260325*0901~HL*1**20*1~NM1*PR*2*CHLIC*****FI*591056496~PER*IC**TE*8664942111*UR*cignaforhcp.cigna.com~HL*2*1*21*1~NM1*1P*2*Provider Name*****XX*1999999984~HL*3*2*22*0~NM1*IL*1*Jones*James****MI*23456789100~REF*6P*00123874~REF*6P*00123874*ACME, Inc.~N3*123 HOMEDALE CT~N4*MIAMI*FL*331792424~DMG*D8*19910202*M~DTP*346*D8*20240101~DTP*347*D8*20241231~DTP*356*D8*20230101~EB*1**5^BL^71^52^62^84^12^BN^4^BQ^BK^2^82^98^6^86^BD^51^69^3^75^81^17^80^76^BG^18^78^79^48^A3^56^13^A1^BR^73^8^7^A0^97^50^BF^19^AD^BH^AF^53^AE^UC^AG^33^AB^99^64^65^1^96^47^A9~EB*1**88**Advantage Pharmacy~EB*1**MH~EB*1**30**Open Access Plus~MSG*Complete Care Management~EB*C*IND*30***23*7500*****N~EB*G*IND*30***23*15000*****N~MSG*Copay does apply to member's out-of-pocket maximum~MSG*Deductible does apply to member's out-of-pocket maximum~MSG*Coinsurance does apply to member's out-of-pocket maximum~EB*C*FAM*30***23*15000*****N~EB*G*FAM*30***23*30000*****N~MSG*Coinsurance does apply to member's out-of-pocket maximum~MSG*Deductible does apply to member's out-of-pocket maximum~MSG*Copay does apply to member's out-of-pocket maximum~EB*G*FAM*30***23*6000*****Y~MSG*Includes services provided by Client Specific Network~MSG*Coinsurance does apply to member's out-of-pocket maximum~MSG*Copay does apply to member's out-of-pocket maximum~MSG*Deductible does apply to member's out-of-pocket maximum~EB*C*FAM*30***23*500*****Y~MSG*Includes services provided by Client Specific Network~EB*G*IND*30***23*3000*****Y~MSG*Includes services provided by Client Specific Network~MSG*Copay does apply to member's out-of-pocket maximum~MSG*Coinsurance does apply to member's out-of-pocket maximum~MSG*Deductible does apply to member's out-of-pocket maximum~EB*C*IND*30***23*250*****Y~MSG*Includes services provided by Client Specific Network~EB*A*IND*30*****.1****Y~EB*A*IND*30*****.5****N~EB*1**89^92^91^90^9^70*********Y~EB*B*IND*89^91****35****N*Y~HSD*****7*34~MSG*Women's Contraceptive Preferred 30 Day~MSG*Preferred 30 Day~MSG*Mail Order is required for Specialty Drugs~SE*55*0001~GE*1*1~IEA*1*149415926~",
+  "eligibilitySearchId": "019fbf29-92d9-7b33-8dba-377dced973ee",
+  "id": "ec_019fbf29-92d8-7921-bd1e-f0180de7591e"
+}
